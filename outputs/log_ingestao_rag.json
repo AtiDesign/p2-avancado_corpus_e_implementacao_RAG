@@ -1,0 +1,41 @@
+{
+  "data_ingestao": "2026-12-08T10:09:19",
+  "modelo_embeddings": "nomic-embed-text",
+  "dimensao_vetor": 768,
+  "metrica_similaridade": "similaridade_de_cosseno (vetores normalizados L2)",
+  "estrategia_particionamento": {
+    "unidade": "Artigo normativo completo (caput + parágrafos + incisos)",
+    "preservacao_hierarquia": "Prefixo com Título, Capítulo e identificação do Artigo",
+    "sobreposicao": "Subdivisão de artigos > 1600 caracteres em blocos de 8 incisos com sobreposição de 1 inciso + repetição do caput"
+  },
+  "total_chunks_indexados": 105,
+  "documentos_processados": [
+    {
+      "documento_id": "RES_UNESP_22_2019",
+      "arquivo": "regimento_geral_pos.pdf",
+      "paginas_uteis": 15,
+      "remocoes_escopo": [
+        "Página 14: removido início do Título III (Pós-Graduação Lato Sensu).",
+        "Página 15: removidos Arts. 72-73 do Título III; retomado a partir do Título IV."
+      ],
+      "total_chunks": 80,
+      "media_caracteres_chunk": 411.1
+    },
+    {
+      "documento_id": "IN_01_2019_STPG_IBB",
+      "arquivo": "normas_complementares_pos.pdf",
+      "paginas_uteis": 1,
+      "remocoes_escopo": [],
+      "total_chunks": 4,
+      "media_caracteres_chunk": 529.0
+    },
+    {
+      "documento_id": "PORTARIA_UNESP_110_2026",
+      "arquivo": "portaria-unesp-110_2026-licencas-docente.pdf",
+      "paginas_uteis": 6,
+      "remocoes_escopo": [],
+      "total_chunks": 21,
+      "media_caracteres_chunk": 724.5
+    }
+  ]
+}

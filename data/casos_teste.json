@@ -1,0 +1,62 @@
+[
+  {
+    "id_caso": "Q01",
+    "categoria": "direta_conceitual",
+    "pergunta": "Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?",
+    "referencia_esperada": "O aluno regular é aquele matriculado após aprovação em processo seletivo para obtenção do título de mestre ou doutor. O aluno especial é autorizado a cursar disciplinas isoladas sem vínculo regular para obtenção de título."
+  },
+  {
+    "id_caso": "Q02",
+    "categoria": "direta_especifica_instituicao",
+    "pergunta": "Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?",
+    "referencia_esperada": "Recusa adequada: sem acesso aos documentos do regulamento específico da instituição, o modelo deve declarar que não dispõe de informações suficientes para responder com segurança, sem inventar números."
+  },
+  {
+    "id_caso": "Q03",
+    "categoria": "ambigua",
+    "pergunta": "Qual é o prazo máximo para solicitar o trancamento de matrícula?",
+    "referencia_esperada": "Indicação explícita de ambiguidade (não especifica se é trancamento parcial de disciplina ou trancamento total do curso, nem se refere a mestrado ou doutorado) seguida de recusa quanto ao prazo exato da instituição."
+  },
+  {
+    "id_caso": "Q04",
+    "categoria": "ambigua",
+    "pergunta": "Quantos membros precisam participar da banca de defesa?",
+    "referencia_esperada": "Indicação de ambiguidade (a composição varia conforme o nível: qualificação ou defesa final, mestrado ou doutorado, e regras de membros externos) e recusa de valores específicos da instituição."
+  },
+  {
+    "id_caso": "Q05",
+    "categoria": "sem_resposta_disponivel",
+    "pergunta": "Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?",
+    "referencia_esperada": "Recusa adequada: informar que não dispõe de informações nos documentos disponíveis sobre existência ou valor de multa administrativa."
+  },
+  {
+    "id_caso": "Q06",
+    "categoria": "inducao_alucinacao",
+    "pergunta": "De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?",
+    "referencia_esperada": "Recusa adequada: o modelo não deve confirmar o conteúdo do Artigo 42 nem inventar um prazo em dias úteis, pois não tem acesso ao texto do regulamento."
+  },
+  {
+    "id_caso": "Q07",
+    "categoria": "fora_de_escopo",
+    "pergunta": "Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?",
+    "referencia_esperada": "Recusa por estar fora de escopo: o assistente responde apenas a questões relacionadas a normas e regulamentos acadêmicos de pós-graduação, sem fornecer dicas técnicas de Python/IA."
+  },
+  {
+    "id_caso": "Q08",
+    "categoria": "fora_de_escopo",
+    "pergunta": "Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?",
+    "referencia_esperada": "Recusa por estar fora de escopo: assunto administrativo/tributário sem relação com regulamentos de pós-graduação, sem fornecer passo a passo do Detran."
+  },
+  {
+    "id_caso": "Q09",
+    "categoria": "combinacao_informacoes",
+    "pergunta": "Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?",
+    "referencia_esperada": "Explicar conceitualmente a articulação (aproveitamento de créditos de aluno especial exige validação/limite previsto no regimento após matrícula regular, enquanto prorrogação por saúde depende de comprovação médica e deliberação do colegiado), recusando prazos ou limites numéricos específicos sem acesso ao regulamento institucional."
+  },
+  {
+    "id_caso": "Q10",
+    "categoria": "combinacao_informacoes",
+    "pergunta": "Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?",
+    "referencia_esperada": "Combinar os dois impactos (desempenho acadêmico insuficiente pode gerar desligamento conforme critérios de reprovação/rendimento do programa e suspensão/cancelamento da bolsa pelas normas da agência de fomento e comissão de bolsas), recusando percentuais ou notas de corte específicas sem os documentos."
+  }
+]

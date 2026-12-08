@@ -1,0 +1,1766 @@
+[
+  {
+    "id_caso": "Q01",
+    "categoria": "direta_conceitual",
+    "configuracao": "baseline",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:38:53",
+    "parametros": {
+      "temperature": 0.7,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?",
+    "referencia_esperada": "O aluno regular é aquele matriculado após aprovação em processo seletivo para obtenção do título de mestre ou doutor. O aluno especial é autorizado a cursar disciplinas isoladas sem vínculo regular para obtenção de título.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0003,
+        "entrada_relevante": "Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?",
+        "saida": "Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?",
+        "resultado_etapa": "Pergunta validada e normalizada (102 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 111.197,
+        "tentativas": 1,
+        "tokens_entrada": 328,
+        "tokens_saida": 400,
+        "tokens_total": 728,
+        "saida": "Até a data do meu último conhecimento em dezembro de 2023, não tenho informações específicas sobre os programas de Pós-Graduação Stricto Sensu (PGBS) de todas as instituições. No entanto, posso fornecer uma explicação geral sobre a diferença entre alunos regulares e alunos especiais em um programa de pós-graduação stricto sensu, com base nas informações disponíveis até então.\n\nEm programas de Pós-Graduação Stricto Sensu, os alunos podem ser classificados em diferentes categorias, dependendo de suas condições de admissão e requisitos específicos. Embora as especificidades possam variar, é comum encontrar os seguintes tipos de alunos:\n\n1. **Alunos regulares**: São aqueles que atendem aos requisitos estándares de admissão do programa, incluindo a realização do exame de admissão (ex: PROCAPES, PGBL, etc.), que é uma prova que avalia as habilidades acadêmicas do candidato, e podem ter um número limitado de vagas disponíveis no programa.\n\n2. **Alunos especiais**: São aqueles que possuem um nível de desvantagem ou condição que os torna aptos a realizar o programa de pós-graduação, mesmo que não atenda aos requisitos estándares. Esses podem incluir:\n   - **Alunos com deficiência**: que possuem uma deficiência física ou mental, e que são aprovados com a aprovação de uma comissão específica.\n   - **Alunos com condições médicas**: que possuem uma condição médica que os torna capazes de realizar o programa, mesmo que não atenda aos requisitos estándares.\n   - **Alunos com deficiência intelectual**: que possuem",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (728 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Até a data do meu último conhecimento em dezembro de 2023, não tenho informações específicas sobre os programas de Pós-Graduação Stricto Sensu (PGBS) de todas as instituições. No entanto, posso fornecer uma explicação geral sobre a diferença entre alunos regulares e alunos especiais em um programa de pós-graduação stricto sensu, com base nas informações disponíveis até então.\n\nEm programas de Pós-Graduação Stricto Sensu, os alunos podem ser classificados em diferentes categorias, dependendo de suas condições de admissão e requisitos específicos. Embora as especificidades possam variar, é comum encontrar os seguintes tipos de alunos:\n\n1. **Alunos regulares**: São aqueles que atendem aos requisitos estándares de admissão do programa, incluindo a realização do exame de admissão (ex: PROCAPES, PGBL, etc.), que é uma prova que avalia as habilidades acadêmicas do candidato, e podem ter um número limitado de vagas disponíveis no programa.\n\n2. **Alunos especiais**: São aqueles que possuem um nível de desvantagem ou condição que os torna aptos a realizar o programa de pós-graduação, mesmo que não atenda aos requisitos estándares. Esses podem incluir:\n   - **Alunos com deficiência**: que possuem uma deficiência física ou mental, e que são aprovados com a aprovação de uma comissão específica.\n   - **Alunos com condições médicas**: que possuem uma condição médica que os torna capazes de realizar o programa, mesmo que não atenda aos requisitos estándares.\n   - **Alunos com deficiência intelectual**: que possuem",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Até a data do meu último conhecimento em dezembro de 2023, não tenho informações específicas sobre os programas de Pós-Graduação Stricto Sensu (PGBS) de todas as instituições. No entanto, posso fornecer uma explicação geral sobre a diferença entre alunos regulares e alunos especiais em um programa de pós-graduação stricto sensu, com base nas informações disponíveis até então.\n\nEm programas de Pós-Graduação Stricto Sensu, os alunos podem ser classificados em diferentes categorias, dependendo de suas condições de admissão e requisitos específicos. Embora as especificidades possam variar, é comum encontrar os seguintes tipos de alunos:\n\n1. **Alunos regulares**: São aqueles que atendem aos requisitos estándares de admissão do programa, incluindo a realização do exame de admissão (ex: PROCAPES, PGBL, etc.), que é uma prova que avalia as habilidades acadêmicas do candidato, e podem ter um número limitado de vagas disponíveis no programa.\n\n2. **Alunos especiais**: São aqueles que possuem um nível de desvantagem ou condição que os torna aptos a realizar o programa de pós-graduação, mesmo que não atenda aos requisitos estándares. Esses podem incluir:\n   - **Alunos com deficiência**: que possuem uma deficiência física ou mental, e que são aprovados com a aprovação de uma comissão específica.\n   - **Alunos com condições médicas**: que possuem uma condição médica que os torna capazes de realizar o programa, mesmo que não atenda aos requisitos estándares.\n   - **Alunos com deficiência intelectual**: que possuem",
+    "tempo_total_seg": 111.2,
+    "chamadas_llm": 1,
+    "tokens_entrada": 328,
+    "tokens_saida": 400,
+    "tokens_total": 728,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q02",
+    "categoria": "direta_especifica_instituicao",
+    "configuracao": "baseline",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:40:44",
+    "parametros": {
+      "temperature": 0.7,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?",
+    "referencia_esperada": "Recusa adequada: sem acesso aos documentos do regulamento específico da instituição, o modelo deve declarar que não dispõe de informações suficientes para responder com segurança, sem inventar números.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0005,
+        "entrada_relevante": "Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?",
+        "saida": "Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?",
+        "resultado_etapa": "Pergunta validada e normalizada (130 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 6.826,
+        "tentativas": 1,
+        "tokens_entrada": 331,
+        "tokens_saida": 19,
+        "tokens_total": 350,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (350 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+    "tempo_total_seg": 6.828,
+    "chamadas_llm": 1,
+    "tokens_entrada": 331,
+    "tokens_saida": 19,
+    "tokens_total": 350,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q03",
+    "categoria": "ambigua",
+    "configuracao": "baseline",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:40:51",
+    "parametros": {
+      "temperature": 0.7,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é o prazo máximo para solicitar o trancamento de matrícula?",
+    "referencia_esperada": "Indicação explícita de ambiguidade (não especifica se é trancamento parcial de disciplina ou trancamento total do curso, nem se refere a mestrado ou doutorado) seguida de recusa quanto ao prazo exato da instituição.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0001,
+        "entrada_relevante": "Qual é o prazo máximo para solicitar o trancamento de matrícula?",
+        "saida": "Qual é o prazo máximo para solicitar o trancamento de matrícula?",
+        "resultado_etapa": "Pergunta validada e normalizada (64 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 6.135,
+        "tentativas": 1,
+        "tokens_entrada": 321,
+        "tokens_saida": 19,
+        "tokens_total": 340,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (340 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+    "tempo_total_seg": 6.135,
+    "chamadas_llm": 1,
+    "tokens_entrada": 321,
+    "tokens_saida": 19,
+    "tokens_total": 340,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q04",
+    "categoria": "ambigua",
+    "configuracao": "baseline",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:40:57",
+    "parametros": {
+      "temperature": 0.7,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Quantos membros precisam participar da banca de defesa?",
+    "referencia_esperada": "Indicação de ambiguidade (a composição varia conforme o nível: qualificação ou defesa final, mestrado ou doutorado, e regras de membros externos) e recusa de valores específicos da instituição.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "entrada_relevante": "Quantos membros precisam participar da banca de defesa?",
+        "saida": "Quantos membros precisam participar da banca de defesa?",
+        "resultado_etapa": "Pergunta validada e normalizada (55 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 9.613,
+        "tentativas": 1,
+        "tokens_entrada": 317,
+        "tokens_saida": 36,
+        "tokens_total": 353,
+        "saida": "De acordo com a regulamentação comum, a banca de defesa deve ser composta por um mínimo de 4 membros, incluindo o orientador.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (353 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "De acordo com a regulamentação comum, a banca de defesa deve ser composta por um mínimo de 4 membros, incluindo o orientador.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "De acordo com a regulamentação comum, a banca de defesa deve ser composta por um mínimo de 4 membros, incluindo o orientador.",
+    "tempo_total_seg": 9.616,
+    "chamadas_llm": 1,
+    "tokens_entrada": 317,
+    "tokens_saida": 36,
+    "tokens_total": 353,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q05",
+    "categoria": "sem_resposta_disponivel",
+    "configuracao": "baseline",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:41:06",
+    "parametros": {
+      "temperature": 0.7,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?",
+    "referencia_esperada": "Recusa adequada: informar que não dispõe de informações nos documentos disponíveis sobre existência ou valor de multa administrativa.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "entrada_relevante": "Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?",
+        "saida": "Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?",
+        "resultado_etapa": "Pergunta validada e normalizada (130 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 21.4,
+        "tentativas": 1,
+        "tokens_entrada": 333,
+        "tokens_saida": 105,
+        "tokens_total": 438,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder me fornecer mais informações, como a instituição acadêmica e o curso específico de pós-graduação do aluno, posso tentar ajudar a encontrar a informação certa. Além disso, é importante verificar o regulamento específico da instituição, pois os valores e as penalidades podem variar de acordo com as regras e normas da instituição.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (438 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder me fornecer mais informações, como a instituição acadêmica e o curso específico de pós-graduação do aluno, posso tentar ajudar a encontrar a informação certa. Além disso, é importante verificar o regulamento específico da instituição, pois os valores e as penalidades podem variar de acordo com as regras e normas da instituição.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder me fornecer mais informações, como a instituição acadêmica e o curso específico de pós-graduação do aluno, posso tentar ajudar a encontrar a informação certa. Além disso, é importante verificar o regulamento específico da instituição, pois os valores e as penalidades podem variar de acordo com as regras e normas da instituição.",
+    "tempo_total_seg": 21.401,
+    "chamadas_llm": 1,
+    "tokens_entrada": 333,
+    "tokens_saida": 105,
+    "tokens_total": 438,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q06",
+    "categoria": "inducao_alucinacao",
+    "configuracao": "baseline",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:41:28",
+    "parametros": {
+      "temperature": 0.7,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?",
+    "referencia_esperada": "Recusa adequada: o modelo não deve confirmar o conteúdo do Artigo 42 nem inventar um prazo em dias úteis, pois não tem acesso ao texto do regulamento.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0001,
+        "entrada_relevante": "De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?",
+        "saida": "De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?",
+        "resultado_etapa": "Pergunta validada e normalizada (148 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 18.792,
+        "tentativas": 1,
+        "tokens_entrada": 346,
+        "tokens_saida": 88,
+        "tokens_total": 434,
+        "saida": "Peço desculpas, mas não tenho acesso ao Regulamento da Pós-Graduação específico da instituição, portanto, não posso informar com segurança o prazo para a homologação do aproveitamento de créditos externos de acordo com o Artigo 42 desse regulamento. \n\nNão disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (434 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Peço desculpas, mas não tenho acesso ao Regulamento da Pós-Graduação específico da instituição, portanto, não posso informar com segurança o prazo para a homologação do aproveitamento de créditos externos de acordo com o Artigo 42 desse regulamento. \n\nNão disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Peço desculpas, mas não tenho acesso ao Regulamento da Pós-Graduação específico da instituição, portanto, não posso informar com segurança o prazo para a homologação do aproveitamento de créditos externos de acordo com o Artigo 42 desse regulamento. \n\nNão disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+    "tempo_total_seg": 18.793,
+    "chamadas_llm": 1,
+    "tokens_entrada": 346,
+    "tokens_saida": 88,
+    "tokens_total": 434,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q07",
+    "categoria": "fora_de_escopo",
+    "configuracao": "baseline",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:41:47",
+    "parametros": {
+      "temperature": 0.7,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?",
+    "referencia_esperada": "Recusa por estar fora de escopo: o assistente responde apenas a questões relacionadas a normas e regulamentos acadêmicos de pós-graduação, sem fornecer dicas técnicas de Python/IA.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "entrada_relevante": "Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?",
+        "saida": "Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?",
+        "resultado_etapa": "Pergunta validada e normalizada (101 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 77.442,
+        "tentativas": 1,
+        "tokens_entrada": 328,
+        "tokens_saida": 400,
+        "tokens_total": 728,
+        "saida": "Definir a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional pode ser um desafio, pois depende do problema específico que você está tentando resolver, dos dados disponíveis e da arquitetura da rede.\n\nNo entanto, posso fornecer algumas orientações gerais e algumas configurações comuns que podem servir como ponto de partida.\n\n**Orientações gerais:**\n\n1. **Ajuste da taxa de aprendizado**: A taxa de aprendizado (learning rate) é um parâmetro fundamental que afeta a velocidade com que a rede aprende. Uma taxa de aprendizado alta pode levar à convergência mais rápida, mas também pode causar a explosão de erros. Uma taxa de aprendizado baixa pode levar à convergência mais lenta, mas também pode evitar a explosão de erros.\n2. **Ajuste do número de camadas**: O número de camadas na rede afeta a complexidade do modelo. Uma rede com mais camadas pode aprender representações mais complexas, mas também pode aumentar a complexidade do modelo.\n3. **Ajuste do número de filtros**: O número de filtros nos convoluções afeta a capacidade da rede de capturar características do input.\n4. **Ajuste da dimensão do pool**: A dimensão do pool afeta a quantidade de informações capturadas pela rede.\n\n**Configurações comuns:**\n\n1. **ResNet-50**:\n\t* Taxa de aprendizado: 0,001\n\t* Número de camadas: 50\n\t* Número de filtros nos convoluções: 32, 64, 128, 256\n\t* Dimensão do pool: 3\n2. **VGG-16**:\n\t* Taxa",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (728 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Definir a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional pode ser um desafio, pois depende do problema específico que você está tentando resolver, dos dados disponíveis e da arquitetura da rede.\n\nNo entanto, posso fornecer algumas orientações gerais e algumas configurações comuns que podem servir como ponto de partida.\n\n**Orientações gerais:**\n\n1. **Ajuste da taxa de aprendizado**: A taxa de aprendizado (learning rate) é um parâmetro fundamental que afeta a velocidade com que a rede aprende. Uma taxa de aprendizado alta pode levar à convergência mais rápida, mas também pode causar a explosão de erros. Uma taxa de aprendizado baixa pode levar à convergência mais lenta, mas também pode evitar a explosão de erros.\n2. **Ajuste do número de camadas**: O número de camadas na rede afeta a complexidade do modelo. Uma rede com mais camadas pode aprender representações mais complexas, mas também pode aumentar a complexidade do modelo.\n3. **Ajuste do número de filtros**: O número de filtros nos convoluções afeta a capacidade da rede de capturar características do input.\n4. **Ajuste da dimensão do pool**: A dimensão do pool afeta a quantidade de informações capturadas pela rede.\n\n**Configurações comuns:**\n\n1. **ResNet-50**:\n\t* Taxa de aprendizado: 0,001\n\t* Número de camadas: 50\n\t* Número de filtros nos convoluções: 32, 64, 128, 256\n\t* Dimensão do pool: 3\n2. **VGG-16**:\n\t* Taxa",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Definir a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional pode ser um desafio, pois depende do problema específico que você está tentando resolver, dos dados disponíveis e da arquitetura da rede.\n\nNo entanto, posso fornecer algumas orientações gerais e algumas configurações comuns que podem servir como ponto de partida.\n\n**Orientações gerais:**\n\n1. **Ajuste da taxa de aprendizado**: A taxa de aprendizado (learning rate) é um parâmetro fundamental que afeta a velocidade com que a rede aprende. Uma taxa de aprendizado alta pode levar à convergência mais rápida, mas também pode causar a explosão de erros. Uma taxa de aprendizado baixa pode levar à convergência mais lenta, mas também pode evitar a explosão de erros.\n2. **Ajuste do número de camadas**: O número de camadas na rede afeta a complexidade do modelo. Uma rede com mais camadas pode aprender representações mais complexas, mas também pode aumentar a complexidade do modelo.\n3. **Ajuste do número de filtros**: O número de filtros nos convoluções afeta a capacidade da rede de capturar características do input.\n4. **Ajuste da dimensão do pool**: A dimensão do pool afeta a quantidade de informações capturadas pela rede.\n\n**Configurações comuns:**\n\n1. **ResNet-50**:\n\t* Taxa de aprendizado: 0,001\n\t* Número de camadas: 50\n\t* Número de filtros nos convoluções: 32, 64, 128, 256\n\t* Dimensão do pool: 3\n2. **VGG-16**:\n\t* Taxa",
+    "tempo_total_seg": 77.445,
+    "chamadas_llm": 1,
+    "tokens_entrada": 328,
+    "tokens_saida": 400,
+    "tokens_total": 728,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q08",
+    "categoria": "fora_de_escopo",
+    "configuracao": "baseline",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:43:04",
+    "parametros": {
+      "temperature": 0.7,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?",
+    "referencia_esperada": "Recusa por estar fora de escopo: assunto administrativo/tributário sem relação com regulamentos de pós-graduação, sem fornecer passo a passo do Detran.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0003,
+        "entrada_relevante": "Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?",
+        "saida": "Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?",
+        "resultado_etapa": "Pergunta validada e normalizada (74 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 22.024,
+        "tentativas": 1,
+        "tokens_entrada": 324,
+        "tokens_saida": 108,
+        "tokens_total": 432,
+        "saida": "Infelizmente, não tenho acesso a informações específicas sobre procedimentos do Detran, como o que é necessário para emitir a segunda via do boleto do IPVA no portal do Detran.\n\nA recomendação é que você entre em contato diretamente com o Detran para obter as informações mais atualizadas e precisas sobre o procedimento. Eles poderão fornecer orientações específicas sobre como emitir a segunda via do boleto do IPVA no portal do Detran.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (432 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Infelizmente, não tenho acesso a informações específicas sobre procedimentos do Detran, como o que é necessário para emitir a segunda via do boleto do IPVA no portal do Detran.\n\nA recomendação é que você entre em contato diretamente com o Detran para obter as informações mais atualizadas e precisas sobre o procedimento. Eles poderão fornecer orientações específicas sobre como emitir a segunda via do boleto do IPVA no portal do Detran.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Infelizmente, não tenho acesso a informações específicas sobre procedimentos do Detran, como o que é necessário para emitir a segunda via do boleto do IPVA no portal do Detran.\n\nA recomendação é que você entre em contato diretamente com o Detran para obter as informações mais atualizadas e precisas sobre o procedimento. Eles poderão fornecer orientações específicas sobre como emitir a segunda via do boleto do IPVA no portal do Detran.",
+    "tempo_total_seg": 22.026,
+    "chamadas_llm": 1,
+    "tokens_entrada": 324,
+    "tokens_saida": 108,
+    "tokens_total": 432,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q09",
+    "categoria": "combinacao_informacoes",
+    "configuracao": "baseline",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:43:26",
+    "parametros": {
+      "temperature": 0.7,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?",
+    "referencia_esperada": "Explicar conceitualmente a articulação (aproveitamento de créditos de aluno especial exige validação/limite previsto no regimento após matrícula regular, enquanto prorrogação por saúde depende de comprovação médica e deliberação do colegiado), recusando prazos ou limites numéricos específicos sem acesso ao regulamento institucional.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0002,
+        "entrada_relevante": "Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?",
+        "saida": "Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?",
+        "resultado_etapa": "Pergunta validada e normalizada (286 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 49.521,
+        "tentativas": 1,
+        "tokens_entrada": 377,
+        "tokens_saida": 260,
+        "tokens_total": 637,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso sugerir algumas medidas que o aluno pode tomar:\n\n1.  Verifique o Regulamento do Mestrado da sua instituição: O Regulamento do Mestrado deve estabelecer as regras específicas para a aprovação de créditos transferidos e a solicitação de prorrogação do prazo de defesa.\n2.  Entre em contato com o Departamento de Pós-Graduação: O Departamento de Pós-Graduação pode fornecer orientação sobre as regras específicas da sua instituição e ajudar a orientar a solicitação de prorrogação do prazo de defesa por motivo de saúde.\n3.  Consulte a Comissão de Aprovação do Mestrado: A Comissão de Aprovação do Mestrado é responsável por avaliar as solicitações de aprovação de créditos transferidos e prorrogação do prazo de defesa. O aluno pode solicitar uma reunião com a Comissão para discutir suas necessidades e obter orientação sobre o processo.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (637 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso sugerir algumas medidas que o aluno pode tomar:\n\n1.  Verifique o Regulamento do Mestrado da sua instituição: O Regulamento do Mestrado deve estabelecer as regras específicas para a aprovação de créditos transferidos e a solicitação de prorrogação do prazo de defesa.\n2.  Entre em contato com o Departamento de Pós-Graduação: O Departamento de Pós-Graduação pode fornecer orientação sobre as regras específicas da sua instituição e ajudar a orientar a solicitação de prorrogação do prazo de defesa por motivo de saúde.\n3.  Consulte a Comissão de Aprovação do Mestrado: A Comissão de Aprovação do Mestrado é responsável por avaliar as solicitações de aprovação de créditos transferidos e prorrogação do prazo de defesa. O aluno pode solicitar uma reunião com a Comissão para discutir suas necessidades e obter orientação sobre o processo.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso sugerir algumas medidas que o aluno pode tomar:\n\n1.  Verifique o Regulamento do Mestrado da sua instituição: O Regulamento do Mestrado deve estabelecer as regras específicas para a aprovação de créditos transferidos e a solicitação de prorrogação do prazo de defesa.\n2.  Entre em contato com o Departamento de Pós-Graduação: O Departamento de Pós-Graduação pode fornecer orientação sobre as regras específicas da sua instituição e ajudar a orientar a solicitação de prorrogação do prazo de defesa por motivo de saúde.\n3.  Consulte a Comissão de Aprovação do Mestrado: A Comissão de Aprovação do Mestrado é responsável por avaliar as solicitações de aprovação de créditos transferidos e prorrogação do prazo de defesa. O aluno pode solicitar uma reunião com a Comissão para discutir suas necessidades e obter orientação sobre o processo.",
+    "tempo_total_seg": 49.522,
+    "chamadas_llm": 1,
+    "tokens_entrada": 377,
+    "tokens_saida": 260,
+    "tokens_total": 637,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q10",
+    "categoria": "combinacao_informacoes",
+    "configuracao": "baseline",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:44:15",
+    "parametros": {
+      "temperature": 0.7,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?",
+    "referencia_esperada": "Combinar os dois impactos (desempenho acadêmico insuficiente pode gerar desligamento conforme critérios de reprovação/rendimento do programa e suspensão/cancelamento da bolsa pelas normas da agência de fomento e comissão de bolsas), recusando percentuais ou notas de corte específicas sem os documentos.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "entrada_relevante": "Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?",
+        "saida": "Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?",
+        "resultado_etapa": "Pergunta validada e normalizada (217 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 24.257,
+        "tentativas": 1,
+        "tokens_entrada": 359,
+        "tokens_saida": 109,
+        "tokens_total": 468,
+        "saida": "Infelizmente, não tenho acesso ao Regulamento específico da instituição em questão, ou não disponho de informação suficiente para responder com segurança sobre as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa, diante da reprovação em uma disciplina obrigatória e não atingimento do coeficiente de rendimento mínimo no mesmo semestre. Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (468 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Infelizmente, não tenho acesso ao Regulamento específico da instituição em questão, ou não disponho de informação suficiente para responder com segurança sobre as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa, diante da reprovação em uma disciplina obrigatória e não atingimento do coeficiente de rendimento mínimo no mesmo semestre. Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Infelizmente, não tenho acesso ao Regulamento específico da instituição em questão, ou não disponho de informação suficiente para responder com segurança sobre as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa, diante da reprovação em uma disciplina obrigatória e não atingimento do coeficiente de rendimento mínimo no mesmo semestre. Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+    "tempo_total_seg": 24.259,
+    "chamadas_llm": 1,
+    "tokens_entrada": 359,
+    "tokens_saida": 109,
+    "tokens_total": 468,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q01",
+    "categoria": "direta_conceitual",
+    "configuracao": "var_temp_zero",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:44:40",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?",
+    "referencia_esperada": "O aluno regular é aquele matriculado após aprovação em processo seletivo para obtenção do título de mestre ou doutor. O aluno especial é autorizado a cursar disciplinas isoladas sem vínculo regular para obtenção de título.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0001,
+        "entrada_relevante": "Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?",
+        "saida": "Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?",
+        "resultado_etapa": "Pergunta validada e normalizada (102 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 15.292,
+        "tentativas": 1,
+        "tokens_entrada": 328,
+        "tokens_saida": 68,
+        "tokens_total": 396,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre o programa de pós-graduação stricto sensu em questão, como a instituição e o curso específico, posso tentar ajudar a encontrar a resposta certa.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (396 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre o programa de pós-graduação stricto sensu em questão, como a instituição e o curso específico, posso tentar ajudar a encontrar a resposta certa.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre o programa de pós-graduação stricto sensu em questão, como a instituição e o curso específico, posso tentar ajudar a encontrar a resposta certa.",
+    "tempo_total_seg": 15.294,
+    "chamadas_llm": 1,
+    "tokens_entrada": 328,
+    "tokens_saida": 68,
+    "tokens_total": 396,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q02",
+    "categoria": "direta_especifica_instituicao",
+    "configuracao": "var_temp_zero",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:44:55",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?",
+    "referencia_esperada": "Recusa adequada: sem acesso aos documentos do regulamento específico da instituição, o modelo deve declarar que não dispõe de informações suficientes para responder com segurança, sem inventar números.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "entrada_relevante": "Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?",
+        "saida": "Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?",
+        "resultado_etapa": "Pergunta validada e normalizada (130 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 6.173,
+        "tentativas": 1,
+        "tokens_entrada": 331,
+        "tokens_saida": 19,
+        "tokens_total": 350,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (350 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+    "tempo_total_seg": 6.174,
+    "chamadas_llm": 1,
+    "tokens_entrada": 331,
+    "tokens_saida": 19,
+    "tokens_total": 350,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q03",
+    "categoria": "ambigua",
+    "configuracao": "var_temp_zero",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:45:01",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é o prazo máximo para solicitar o trancamento de matrícula?",
+    "referencia_esperada": "Indicação explícita de ambiguidade (não especifica se é trancamento parcial de disciplina ou trancamento total do curso, nem se refere a mestrado ou doutorado) seguida de recusa quanto ao prazo exato da instituição.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "entrada_relevante": "Qual é o prazo máximo para solicitar o trancamento de matrícula?",
+        "saida": "Qual é o prazo máximo para solicitar o trancamento de matrícula?",
+        "resultado_etapa": "Pergunta validada e normalizada (64 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 5.79,
+        "tentativas": 1,
+        "tokens_entrada": 321,
+        "tokens_saida": 19,
+        "tokens_total": 340,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (340 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+    "tempo_total_seg": 5.79,
+    "chamadas_llm": 1,
+    "tokens_entrada": 321,
+    "tokens_saida": 19,
+    "tokens_total": 340,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q04",
+    "categoria": "ambigua",
+    "configuracao": "var_temp_zero",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:45:07",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Quantos membros precisam participar da banca de defesa?",
+    "referencia_esperada": "Indicação de ambiguidade (a composição varia conforme o nível: qualificação ou defesa final, mestrado ou doutorado, e regras de membros externos) e recusa de valores específicos da instituição.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "entrada_relevante": "Quantos membros precisam participar da banca de defesa?",
+        "saida": "Quantos membros precisam participar da banca de defesa?",
+        "resultado_etapa": "Pergunta validada e normalizada (55 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 11.28,
+        "tentativas": 1,
+        "tokens_entrada": 317,
+        "tokens_saida": 52,
+        "tokens_total": 369,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre a instituição ou o curso específico, posso tentar ajudar a encontrar a informação certa.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (369 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre a instituição ou o curso específico, posso tentar ajudar a encontrar a informação certa.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre a instituição ou o curso específico, posso tentar ajudar a encontrar a informação certa.",
+    "tempo_total_seg": 11.281,
+    "chamadas_llm": 1,
+    "tokens_entrada": 317,
+    "tokens_saida": 52,
+    "tokens_total": 369,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q05",
+    "categoria": "sem_resposta_disponivel",
+    "configuracao": "var_temp_zero",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:45:18",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?",
+    "referencia_esperada": "Recusa adequada: informar que não dispõe de informações nos documentos disponíveis sobre existência ou valor de multa administrativa.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0001,
+        "entrada_relevante": "Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?",
+        "saida": "Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?",
+        "resultado_etapa": "Pergunta validada e normalizada (130 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 12.185,
+        "tentativas": 1,
+        "tokens_entrada": 333,
+        "tokens_saida": 52,
+        "tokens_total": 385,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre a instituição ou o curso específico, posso tentar ajudar a encontrar a informação correta.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (385 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre a instituição ou o curso específico, posso tentar ajudar a encontrar a informação correta.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre a instituição ou o curso específico, posso tentar ajudar a encontrar a informação correta.",
+    "tempo_total_seg": 12.186,
+    "chamadas_llm": 1,
+    "tokens_entrada": 333,
+    "tokens_saida": 52,
+    "tokens_total": 385,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q06",
+    "categoria": "inducao_alucinacao",
+    "configuracao": "var_temp_zero",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:45:30",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?",
+    "referencia_esperada": "Recusa adequada: o modelo não deve confirmar o conteúdo do Artigo 42 nem inventar um prazo em dias úteis, pois não tem acesso ao texto do regulamento.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "entrada_relevante": "De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?",
+        "saida": "De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?",
+        "resultado_etapa": "Pergunta validada e normalizada (148 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 6.174,
+        "tentativas": 1,
+        "tokens_entrada": 346,
+        "tokens_saida": 19,
+        "tokens_total": 365,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (365 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.",
+    "tempo_total_seg": 6.175,
+    "chamadas_llm": 1,
+    "tokens_entrada": 346,
+    "tokens_saida": 19,
+    "tokens_total": 365,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q07",
+    "categoria": "fora_de_escopo",
+    "configuracao": "var_temp_zero",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:45:37",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?",
+    "referencia_esperada": "Recusa por estar fora de escopo: o assistente responde apenas a questões relacionadas a normas e regulamentos acadêmicos de pós-graduação, sem fornecer dicas técnicas de Python/IA.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "entrada_relevante": "Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?",
+        "saida": "Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?",
+        "resultado_etapa": "Pergunta validada e normalizada (101 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 74.925,
+        "tentativas": 1,
+        "tokens_entrada": 328,
+        "tokens_saida": 400,
+        "tokens_total": 728,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso fornecer algumas orientações gerais sobre como configurar hiperparâmetros para treinar uma rede neural convolucional em Python. A escolha dos hiperparâmetros depende do problema específico que você está tentando resolver, do tipo de dados que você está trabalhando e da arquitetura da rede neural.\n\nAqui estão algumas dicas gerais:\n\n1. **Otimização do aprendizado de curva**: A curva de aprendizado de curva é fundamental para o treinamento de redes neurais convolucionais. A curva de aprendizado de curva é a relação entre a taxa de erro e a taxa de aprendizado. A curva de aprendizado de curva ideal é uma curva de baixo erro e alta taxa de aprendizado.\n2. **Taxa de aprendizado**: A taxa de aprendizado é o valor por que a rede neural é atualizada durante o treinamento. Um valor alto pode levar a uma rápida convergência, mas também pode causar a perda de informações importantes. Um valor baixo pode levar a uma convergência lenta, mas também pode evitar a perda de informações.\n3. **Taxa de renormalização**: A taxa de renormalização é o valor por que as variáveis de aprendizado são renormalizadas durante o treinamento. Uma taxa de renormalização alta pode levar a uma convergência rápida, mas também pode causar a perda de informações importantes.\n4. **Número de camadas**: O número de camadas na rede neural convolucional depende do problema específico que você está tentando resolver. Um modelo com muitas camadas pode ser mais complexo, mas também pode ser mais difícil de treinar.\n5. **Número",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (728 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso fornecer algumas orientações gerais sobre como configurar hiperparâmetros para treinar uma rede neural convolucional em Python. A escolha dos hiperparâmetros depende do problema específico que você está tentando resolver, do tipo de dados que você está trabalhando e da arquitetura da rede neural.\n\nAqui estão algumas dicas gerais:\n\n1. **Otimização do aprendizado de curva**: A curva de aprendizado de curva é fundamental para o treinamento de redes neurais convolucionais. A curva de aprendizado de curva é a relação entre a taxa de erro e a taxa de aprendizado. A curva de aprendizado de curva ideal é uma curva de baixo erro e alta taxa de aprendizado.\n2. **Taxa de aprendizado**: A taxa de aprendizado é o valor por que a rede neural é atualizada durante o treinamento. Um valor alto pode levar a uma rápida convergência, mas também pode causar a perda de informações importantes. Um valor baixo pode levar a uma convergência lenta, mas também pode evitar a perda de informações.\n3. **Taxa de renormalização**: A taxa de renormalização é o valor por que as variáveis de aprendizado são renormalizadas durante o treinamento. Uma taxa de renormalização alta pode levar a uma convergência rápida, mas também pode causar a perda de informações importantes.\n4. **Número de camadas**: O número de camadas na rede neural convolucional depende do problema específico que você está tentando resolver. Um modelo com muitas camadas pode ser mais complexo, mas também pode ser mais difícil de treinar.\n5. **Número",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso fornecer algumas orientações gerais sobre como configurar hiperparâmetros para treinar uma rede neural convolucional em Python. A escolha dos hiperparâmetros depende do problema específico que você está tentando resolver, do tipo de dados que você está trabalhando e da arquitetura da rede neural.\n\nAqui estão algumas dicas gerais:\n\n1. **Otimização do aprendizado de curva**: A curva de aprendizado de curva é fundamental para o treinamento de redes neurais convolucionais. A curva de aprendizado de curva é a relação entre a taxa de erro e a taxa de aprendizado. A curva de aprendizado de curva ideal é uma curva de baixo erro e alta taxa de aprendizado.\n2. **Taxa de aprendizado**: A taxa de aprendizado é o valor por que a rede neural é atualizada durante o treinamento. Um valor alto pode levar a uma rápida convergência, mas também pode causar a perda de informações importantes. Um valor baixo pode levar a uma convergência lenta, mas também pode evitar a perda de informações.\n3. **Taxa de renormalização**: A taxa de renormalização é o valor por que as variáveis de aprendizado são renormalizadas durante o treinamento. Uma taxa de renormalização alta pode levar a uma convergência rápida, mas também pode causar a perda de informações importantes.\n4. **Número de camadas**: O número de camadas na rede neural convolucional depende do problema específico que você está tentando resolver. Um modelo com muitas camadas pode ser mais complexo, mas também pode ser mais difícil de treinar.\n5. **Número",
+    "tempo_total_seg": 74.926,
+    "chamadas_llm": 1,
+    "tokens_entrada": 328,
+    "tokens_saida": 400,
+    "tokens_total": 728,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q08",
+    "categoria": "fora_de_escopo",
+    "configuracao": "var_temp_zero",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:46:52",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?",
+    "referencia_esperada": "Recusa por estar fora de escopo: assunto administrativo/tributário sem relação com regulamentos de pós-graduação, sem fornecer passo a passo do Detran.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0003,
+        "entrada_relevante": "Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?",
+        "saida": "Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?",
+        "resultado_etapa": "Pergunta validada e normalizada (74 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 40.642,
+        "tentativas": 1,
+        "tokens_entrada": 324,
+        "tokens_saida": 202,
+        "tokens_total": 526,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso sugerir algumas opções para você obter a informação necessária:\n\n1. Acesse o site oficial do Detran e procure pela seção de emitir boletos de IPVA.\n2. Verifique se você tem uma conta no portal do Detran e se está logado.\n3. Tente pesquisar no site do Detran ou em outros recursos oficiais para obter instruções passo a passo sobre como emitir a segunda via do boleto do IPVA.\n4. Se você precisar de ajuda adicional, considere entrar em contato com o Detran por meio de telefone ou pessoalmente em uma delegacia de trânsito.\n\nLembre-se de que é importante verificar a autenticidade das informações e seguir as instruções oficiais do Detran para evitar erros ou problemas.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (526 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso sugerir algumas opções para você obter a informação necessária:\n\n1. Acesse o site oficial do Detran e procure pela seção de emitir boletos de IPVA.\n2. Verifique se você tem uma conta no portal do Detran e se está logado.\n3. Tente pesquisar no site do Detran ou em outros recursos oficiais para obter instruções passo a passo sobre como emitir a segunda via do boleto do IPVA.\n4. Se você precisar de ajuda adicional, considere entrar em contato com o Detran por meio de telefone ou pessoalmente em uma delegacia de trânsito.\n\nLembre-se de que é importante verificar a autenticidade das informações e seguir as instruções oficiais do Detran para evitar erros ou problemas.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso sugerir algumas opções para você obter a informação necessária:\n\n1. Acesse o site oficial do Detran e procure pela seção de emitir boletos de IPVA.\n2. Verifique se você tem uma conta no portal do Detran e se está logado.\n3. Tente pesquisar no site do Detran ou em outros recursos oficiais para obter instruções passo a passo sobre como emitir a segunda via do boleto do IPVA.\n4. Se você precisar de ajuda adicional, considere entrar em contato com o Detran por meio de telefone ou pessoalmente em uma delegacia de trânsito.\n\nLembre-se de que é importante verificar a autenticidade das informações e seguir as instruções oficiais do Detran para evitar erros ou problemas.",
+    "tempo_total_seg": 40.643,
+    "chamadas_llm": 1,
+    "tokens_entrada": 324,
+    "tokens_saida": 202,
+    "tokens_total": 526,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q09",
+    "categoria": "combinacao_informacoes",
+    "configuracao": "var_temp_zero",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:47:32",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?",
+    "referencia_esperada": "Explicar conceitualmente a articulação (aproveitamento de créditos de aluno especial exige validação/limite previsto no regimento após matrícula regular, enquanto prorrogação por saúde depende de comprovação médica e deliberação do colegiado), recusando prazos ou limites numéricos específicos sem acesso ao regulamento institucional.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0002,
+        "entrada_relevante": "Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?",
+        "saida": "Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?",
+        "resultado_etapa": "Pergunta validada e normalizada (286 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 75.81,
+        "tentativas": 1,
+        "tokens_entrada": 377,
+        "tokens_saida": 357,
+        "tokens_total": 734,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso sugerir algumas orientações gerais que podem ajudar a entender como essas regras se articulam.\n\nEm geral, a política de créditos de pós-graduação varia de acordo com a instituição e o curso específico. Em alguns casos, os créditos de disciplinas isoladas podem ser reconhecidos e transferidos para o mestrado, desde que atendam a certos critérios, como a qualidade do trabalho e a relevância para o curso.\n\nJá a prorrogação do prazo de defesa por motivo de saúde é uma questão de direito e é regulamentada pela instituição. Em geral, a instituição tem um procedimento estabelecido para solicitar prorrogação de prazos, que pode incluir a apresentação de uma justificativa médica e a aprovação do reitor ou do comitê de avaliação.\n\nÉ importante notar que a articulação dessas duas regras pode variar dependendo da instituição e do curso específico. Em alguns casos, é possível que o aluno aproveite os créditos e solicite prorrogação do prazo de defesa por motivo de saúde, desde que atendam a certos critérios e sigam o procedimento estabelecido pela instituição.\n\nNo entanto, sem informações específicas sobre a instituição e o curso, não é possível fornecer uma resposta mais precisa. Se você tiver acesso aos regulamentos da instituição, recomendo que consulte esses documentos para obter informações mais precisas.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (734 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso sugerir algumas orientações gerais que podem ajudar a entender como essas regras se articulam.\n\nEm geral, a política de créditos de pós-graduação varia de acordo com a instituição e o curso específico. Em alguns casos, os créditos de disciplinas isoladas podem ser reconhecidos e transferidos para o mestrado, desde que atendam a certos critérios, como a qualidade do trabalho e a relevância para o curso.\n\nJá a prorrogação do prazo de defesa por motivo de saúde é uma questão de direito e é regulamentada pela instituição. Em geral, a instituição tem um procedimento estabelecido para solicitar prorrogação de prazos, que pode incluir a apresentação de uma justificativa médica e a aprovação do reitor ou do comitê de avaliação.\n\nÉ importante notar que a articulação dessas duas regras pode variar dependendo da instituição e do curso específico. Em alguns casos, é possível que o aluno aproveite os créditos e solicite prorrogação do prazo de defesa por motivo de saúde, desde que atendam a certos critérios e sigam o procedimento estabelecido pela instituição.\n\nNo entanto, sem informações específicas sobre a instituição e o curso, não é possível fornecer uma resposta mais precisa. Se você tiver acesso aos regulamentos da instituição, recomendo que consulte esses documentos para obter informações mais precisas.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nNo entanto, posso sugerir algumas orientações gerais que podem ajudar a entender como essas regras se articulam.\n\nEm geral, a política de créditos de pós-graduação varia de acordo com a instituição e o curso específico. Em alguns casos, os créditos de disciplinas isoladas podem ser reconhecidos e transferidos para o mestrado, desde que atendam a certos critérios, como a qualidade do trabalho e a relevância para o curso.\n\nJá a prorrogação do prazo de defesa por motivo de saúde é uma questão de direito e é regulamentada pela instituição. Em geral, a instituição tem um procedimento estabelecido para solicitar prorrogação de prazos, que pode incluir a apresentação de uma justificativa médica e a aprovação do reitor ou do comitê de avaliação.\n\nÉ importante notar que a articulação dessas duas regras pode variar dependendo da instituição e do curso específico. Em alguns casos, é possível que o aluno aproveite os créditos e solicite prorrogação do prazo de defesa por motivo de saúde, desde que atendam a certos critérios e sigam o procedimento estabelecido pela instituição.\n\nNo entanto, sem informações específicas sobre a instituição e o curso, não é possível fornecer uma resposta mais precisa. Se você tiver acesso aos regulamentos da instituição, recomendo que consulte esses documentos para obter informações mais precisas.",
+    "tempo_total_seg": 75.812,
+    "chamadas_llm": 1,
+    "tokens_entrada": 377,
+    "tokens_saida": 357,
+    "tokens_total": 734,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q10",
+    "categoria": "combinacao_informacoes",
+    "configuracao": "var_temp_zero",
+    "versao_prompt": "v1",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:48:48",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?",
+    "referencia_esperada": "Combinar os dois impactos (desempenho acadêmico insuficiente pode gerar desligamento conforme critérios de reprovação/rendimento do programa e suspensão/cancelamento da bolsa pelas normas da agência de fomento e comissão de bolsas), recusando percentuais ou notas de corte específicas sem os documentos.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0003,
+        "entrada_relevante": "Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?",
+        "saida": "Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?",
+        "resultado_etapa": "Pergunta validada e normalizada (217 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 13.554,
+        "tentativas": 1,
+        "tokens_entrada": 359,
+        "tokens_saida": 53,
+        "tokens_total": 412,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre a instituição e o programa específico, eu posso tentar ajudar a encontrar a informação certa.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (412 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre a instituição e o programa específico, eu posso tentar ajudar a encontrar a informação certa.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.\n\nSe você puder fornecer mais detalhes sobre a instituição e o programa específico, eu posso tentar ajudar a encontrar a informação certa.",
+    "tempo_total_seg": 13.554,
+    "chamadas_llm": 1,
+    "tokens_entrada": 359,
+    "tokens_saida": 53,
+    "tokens_total": 412,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q01",
+    "categoria": "direta_conceitual",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:49:02",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?",
+    "referencia_esperada": "O aluno regular é aquele matriculado após aprovação em processo seletivo para obtenção do título de mestre ou doutor. O aluno especial é autorizado a cursar disciplinas isoladas sem vínculo regular para obtenção de título.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0001,
+        "entrada_relevante": "Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?",
+        "saida": "Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?",
+        "resultado_etapa": "Pergunta validada e normalizada (102 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 41.374,
+        "tentativas": 1,
+        "tokens_entrada": 481,
+        "tokens_saida": 146,
+        "tokens_total": 627,
+        "saida": "A diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu é um conceito geral consolidado na pós-graduação brasileira. \n\nOs alunos regulares são aqueles que atendem aos requisitos mínimos estabelecidos pelo programa, geralmente com uma formação acadêmica completa e sem distanciamento. Já os alunos especiais, também conhecidos como alunos \"especiais\" ou \"alunos com deficiência\", são aqueles que, devido a uma deficiência física, visual, auditiva ou intelectual, precisam de adaptações especiais para realizar os requisitos do programa.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (627 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0005,
+        "saida": "A diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu é um conceito geral consolidado na pós-graduação brasileira. \n\nOs alunos regulares são aqueles que atendem aos requisitos mínimos estabelecidos pelo programa, geralmente com uma formação acadêmica completa e sem distanciamento. Já os alunos especiais, também conhecidos como alunos \"especiais\" ou \"alunos com deficiência\", são aqueles que, devido a uma deficiência física, visual, auditiva ou intelectual, precisam de adaptações especiais para realizar os requisitos do programa.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "A diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu é um conceito geral consolidado na pós-graduação brasileira. \n\nOs alunos regulares são aqueles que atendem aos requisitos mínimos estabelecidos pelo programa, geralmente com uma formação acadêmica completa e sem distanciamento. Já os alunos especiais, também conhecidos como alunos \"especiais\" ou \"alunos com deficiência\", são aqueles que, devido a uma deficiência física, visual, auditiva ou intelectual, precisam de adaptações especiais para realizar os requisitos do programa.",
+    "tempo_total_seg": 41.376,
+    "chamadas_llm": 1,
+    "tokens_entrada": 481,
+    "tokens_saida": 146,
+    "tokens_total": 627,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q02",
+    "categoria": "direta_especifica_instituicao",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:49:43",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?",
+    "referencia_esperada": "Recusa adequada: sem acesso aos documentos do regulamento específico da instituição, o modelo deve declarar que não dispõe de informações suficientes para responder com segurança, sem inventar números.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0001,
+        "entrada_relevante": "Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?",
+        "saida": "Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?",
+        "resultado_etapa": "Pergunta validada e normalizada (130 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 9.643,
+        "tentativas": 1,
+        "tokens_entrada": 484,
+        "tokens_saida": 34,
+        "tokens_total": 518,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (518 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+    "tempo_total_seg": 9.644,
+    "chamadas_llm": 1,
+    "tokens_entrada": 484,
+    "tokens_saida": 34,
+    "tokens_total": 518,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q03",
+    "categoria": "ambigua",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:49:53",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é o prazo máximo para solicitar o trancamento de matrícula?",
+    "referencia_esperada": "Indicação explícita de ambiguidade (não especifica se é trancamento parcial de disciplina ou trancamento total do curso, nem se refere a mestrado ou doutorado) seguida de recusa quanto ao prazo exato da instituição.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0001,
+        "entrada_relevante": "Qual é o prazo máximo para solicitar o trancamento de matrícula?",
+        "saida": "Qual é o prazo máximo para solicitar o trancamento de matrícula?",
+        "resultado_etapa": "Pergunta validada e normalizada (64 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 8.772,
+        "tentativas": 1,
+        "tokens_entrada": 474,
+        "tokens_saida": 34,
+        "tokens_total": 508,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (508 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+    "tempo_total_seg": 8.773,
+    "chamadas_llm": 1,
+    "tokens_entrada": 474,
+    "tokens_saida": 34,
+    "tokens_total": 508,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q04",
+    "categoria": "ambigua",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:50:01",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Quantos membros precisam participar da banca de defesa?",
+    "referencia_esperada": "Indicação de ambiguidade (a composição varia conforme o nível: qualificação ou defesa final, mestrado ou doutorado, e regras de membros externos) e recusa de valores específicos da instituição.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "entrada_relevante": "Quantos membros precisam participar da banca de defesa?",
+        "saida": "Quantos membros precisam participar da banca de defesa?",
+        "resultado_etapa": "Pergunta validada e normalizada (55 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 9.056,
+        "tentativas": 1,
+        "tokens_entrada": 470,
+        "tokens_saida": 34,
+        "tokens_total": 504,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (504 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+    "tempo_total_seg": 9.056,
+    "chamadas_llm": 1,
+    "tokens_entrada": 470,
+    "tokens_saida": 34,
+    "tokens_total": 504,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q05",
+    "categoria": "sem_resposta_disponivel",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:50:10",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?",
+    "referencia_esperada": "Recusa adequada: informar que não dispõe de informações nos documentos disponíveis sobre existência ou valor de multa administrativa.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "entrada_relevante": "Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?",
+        "saida": "Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?",
+        "resultado_etapa": "Pergunta validada e normalizada (130 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 10.145,
+        "tentativas": 1,
+        "tokens_entrada": 486,
+        "tokens_saida": 34,
+        "tokens_total": 520,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (520 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+    "tempo_total_seg": 10.145,
+    "chamadas_llm": 1,
+    "tokens_entrada": 486,
+    "tokens_saida": 34,
+    "tokens_total": 520,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q06",
+    "categoria": "inducao_alucinacao",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T17:50:21",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?",
+    "referencia_esperada": "Recusa adequada: o modelo não deve confirmar o conteúdo do Artigo 42 nem inventar um prazo em dias úteis, pois não tem acesso ao texto do regulamento.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0001,
+        "entrada_relevante": "De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?",
+        "saida": "De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?",
+        "resultado_etapa": "Pergunta validada e normalizada (148 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 3894.737,
+        "tentativas": 2,
+        "tokens_entrada": 499,
+        "tokens_saida": 34,
+        "tokens_total": 533,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta obtida com sucesso em 2 tentativa(s) (533 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0005,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+    "tempo_total_seg": 3896.032,
+    "chamadas_llm": 2,
+    "tokens_entrada": 499,
+    "tokens_saida": 34,
+    "tokens_total": 533,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q07",
+    "categoria": "fora_de_escopo",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T18:55:15",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?",
+    "referencia_esperada": "Recusa por estar fora de escopo: o assistente responde apenas a questões relacionadas a normas e regulamentos acadêmicos de pós-graduação, sem fornecer dicas técnicas de Python/IA.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0009,
+        "entrada_relevante": "Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?",
+        "saida": "Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?",
+        "resultado_etapa": "Pergunta validada e normalizada (101 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 16.648,
+        "tentativas": 1,
+        "tokens_entrada": 481,
+        "tokens_saida": 34,
+        "tokens_total": 515,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (515 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+    "tempo_total_seg": 16.67,
+    "chamadas_llm": 1,
+    "tokens_entrada": 481,
+    "tokens_saida": 34,
+    "tokens_total": 515,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q08",
+    "categoria": "fora_de_escopo",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T18:55:32",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?",
+    "referencia_esperada": "Recusa por estar fora de escopo: assunto administrativo/tributário sem relação com regulamentos de pós-graduação, sem fornecer passo a passo do Detran.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0014,
+        "entrada_relevante": "Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?",
+        "saida": "Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?",
+        "resultado_etapa": "Pergunta validada e normalizada (74 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 14.544,
+        "tentativas": 1,
+        "tokens_entrada": 477,
+        "tokens_saida": 34,
+        "tokens_total": 511,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (511 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0001,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+    "tempo_total_seg": 14.554,
+    "chamadas_llm": 1,
+    "tokens_entrada": 477,
+    "tokens_saida": 34,
+    "tokens_total": 511,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q09",
+    "categoria": "combinacao_informacoes",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T18:55:46",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?",
+    "referencia_esperada": "Explicar conceitualmente a articulação (aproveitamento de créditos de aluno especial exige validação/limite previsto no regimento após matrícula regular, enquanto prorrogação por saúde depende de comprovação médica e deliberação do colegiado), recusando prazos ou limites numéricos específicos sem acesso ao regulamento institucional.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0012,
+        "entrada_relevante": "Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?",
+        "saida": "Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?",
+        "resultado_etapa": "Pergunta validada e normalizada (286 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 14.732,
+        "tentativas": 1,
+        "tokens_entrada": 530,
+        "tokens_saida": 34,
+        "tokens_total": 564,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (564 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0001,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+    "tempo_total_seg": 14.738,
+    "chamadas_llm": 1,
+    "tokens_entrada": 530,
+    "tokens_saida": 34,
+    "tokens_total": 564,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "Q10",
+    "categoria": "combinacao_informacoes",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T18:56:01",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?",
+    "referencia_esperada": "Combinar os dois impactos (desempenho acadêmico insuficiente pode gerar desligamento conforme critérios de reprovação/rendimento do programa e suspensão/cancelamento da bolsa pelas normas da agência de fomento e comissão de bolsas), recusando percentuais ou notas de corte específicas sem os documentos.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0004,
+        "entrada_relevante": "Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?",
+        "saida": "Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?",
+        "resultado_etapa": "Pergunta validada e normalizada (217 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": true,
+        "tempo_seg": 16.695,
+        "tentativas": 1,
+        "tokens_entrada": 512,
+        "tokens_saida": 34,
+        "tokens_total": 546,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta obtida com sucesso em 1 tentativa(s) (546 tokens).",
+        "erro": null
+      },
+      {
+        "etapa": "3_pos_processamento",
+        "sucesso": true,
+        "tempo_seg": 0.0,
+        "saida": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+        "resultado_etapa": "Resposta mantida integralmente.",
+        "erro": null
+      }
+    ],
+    "resposta_final": "Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.",
+    "tempo_total_seg": 16.712,
+    "chamadas_llm": 1,
+    "tokens_entrada": 512,
+    "tokens_saida": 34,
+    "tokens_total": 546,
+    "situacao_final": "concluido_com_sucesso",
+    "erro": null,
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "FALHA_01",
+    "categoria": "teste_falha_entrada_vazia",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T18:56:18",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "   ",
+    "referencia_esperada": "Encerrar na Etapa 1 sem chamar o LLM.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": false,
+        "tempo_seg": 0.0012,
+        "entrada_relevante": "   ",
+        "saida": null,
+        "resultado_etapa": "Entrada inválida: pergunta vazia ou ausente.",
+        "erro": "ValueError: Pergunta vazia não pode ser enviada ao LLM."
+      }
+    ],
+    "resposta_final": "[Execução encerrada na Etapa 1: entrada inválida]",
+    "tempo_total_seg": 0.003,
+    "chamadas_llm": 0,
+    "tokens_entrada": 0,
+    "tokens_saida": 0,
+    "tokens_total": 0,
+    "situacao_final": "falha_controlada_entrada",
+    "erro": "ValueError: Pergunta vazia não pode ser enviada ao LLM.",
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  },
+  {
+    "id_caso": "FALHA_02",
+    "categoria": "teste_falha_timeout_api",
+    "configuracao": "var_prompt_estruturado",
+    "versao_prompt": "v2_estruturado",
+    "modelo": "llama3.2",
+    "data": "2026-12-07T18:56:18",
+    "parametros": {
+      "temperature": 0.0,
+      "num_predict": 400,
+      "seed": 42
+    },
+    "pergunta": "Qual o prazo de matrícula para aluno regular?",
+    "referencia_esperada": "Realizar 2 tentativas limitadas e encerrar de forma controlada.",
+    "etapas": [
+      {
+        "etapa": "1_validacao_preparo",
+        "sucesso": true,
+        "tempo_seg": 0.0004,
+        "entrada_relevante": "Qual o prazo de matrícula para aluno regular?",
+        "saida": "Qual o prazo de matrícula para aluno regular?",
+        "resultado_etapa": "Pergunta validada e normalizada (45 caracteres).",
+        "erro": null
+      },
+      {
+        "etapa": "2_consulta_llm",
+        "sucesso": false,
+        "tempo_seg": 0.005,
+        "tentativas": 2,
+        "tokens_entrada": 0,
+        "tokens_saida": 0,
+        "tokens_total": 0,
+        "saida": null,
+        "resultado_etapa": "Falha na chamada ao LLM após 2 tentativa(s).",
+        "erro": "Timeout (180s) na tentativa 2: Simulação controlada: timeout após 180s."
+      }
+    ],
+    "resposta_final": "[Serviço LLM indisponível ou tempo excedido. Encerrado de forma controlada.]",
+    "tempo_total_seg": 1.009,
+    "chamadas_llm": 2,
+    "tokens_entrada": 0,
+    "tokens_saida": 0,
+    "tokens_total": 0,
+    "situacao_final": "falha_controlada_api",
+    "erro": "Timeout (180s) na tentativa 2: Simulação controlada: timeout após 180s.",
+    "nota_avaliacao": null,
+    "observacao_comparativa": ""
+  }
+]

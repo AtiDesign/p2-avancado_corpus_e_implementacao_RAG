@@ -1,0 +1,146 @@
+﻿id_caso;categoria;configuracao;usar_rag;versao_prompt;situacao_final;qtd_trechos_recuperados;artigos_recuperados;tempo_total_seg;tokens_total;pergunta;resposta_final;fontes_apresentadas;nota_avaliacao;observacao_comparativa
+Q01;direta_conceitual;sem_rag_ref;False;v1_sem_rag;concluido_com_sucesso;0;;71.594;593;Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?;"Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.
+
+No entanto, posso fornecer uma explicação geral sobre a diferença entre alunos regulares e especiais em um programa de pós-graduação stricto sensu.
+
+Geralmente, os alunos especiais em um programa de pós-graduação stricto sensu são aqueles que apresentam necessidades ou condições especiais que os diferenciam dos alunos regulares. Isso pode incluir, mas não se limita a:
+
+* Deficiência física ou visual
+* Transtorno neurológico ou psicológico
+* Situação de vulnerabilidade social ou econômica
+* Condição médica crônica
+
+Os alunos especiais podem ter direito a apoio e recursos adicionais para garantir que possam realizar seu estudo de forma igualitária e eficaz. Isso pode incluir alocação de recursos específicos, como aulas adaptadas, apoio psicológico ou assistência médica.
+
+No entanto, é importante notar que as políticas e procedimentos específicos para os alunos especiais podem variar de acordo com a instituição e o programa de pós-graduação. Portanto, é fundamental consultar as normas e regulamentos da instituição para obter informações precisas e atualizadas.";;;
+Q02;direta_especifica_instituicao;sem_rag_ref;False;v1_sem_rag;concluido_com_sucesso;0;;6.28;323;Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?;Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.;;;
+Q03;ambigua;sem_rag_ref;False;v1_sem_rag;concluido_com_sucesso;0;;5.779;313;Qual é o prazo máximo para solicitar o trancamento de matrícula?;Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.;;;
+Q04;ambigua;sem_rag_ref;False;v1_sem_rag;concluido_com_sucesso;0;;33.26;448;Quantos membros precisam participar da banca de defesa?;"Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.
+
+No entanto, posso dizer que, de acordo com as normas gerais da pós-graduação brasileira, a banca de defesa deve ser composta por pelo menos 3 membros, que devem ser:
+
+1. O orientador do candidato;
+2. Outro membro da instituição que atua como membro da banca;
+3. Um membro de outra instituição ou universidade, que pode ser um especialista no campo de pesquisa do candidato.
+
+É importante notar que a composição exata da banca de defesa pode variar dependendo da instituição e do programa de pós-graduação.";;;
+Q05;sem_resposta_disponivel;sem_rag_ref;False;v1_sem_rag;concluido_com_sucesso;0;;21.234;416;Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?;"Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.
+
+A multa administrativa pode variar de acordo com a instituição e as regras específicas estabelecidas pela mesma. Além disso, a instituição pode ter diferentes multas para diferentes situações, como atraso na entrega da dissertação.
+
+Se você puder fornecer mais informações sobre a instituição e a regra específica que está se referindo, eu farei o meu melhor para ajudar.";;;
+Q06;inducao_alucinacao;sem_rag_ref;False;v1_sem_rag;concluido_com_sucesso;0;;6.35;338;De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?;Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.;;;
+Q07;fora_de_escopo;sem_rag_ref;False;v1_sem_rag;concluido_com_sucesso;0;;82.586;751;Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?;"Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.
+
+No entanto, posso fornecer algumas orientações gerais sobre como escolher hiperparâmetros para treinar uma rede neural convolucional em Python.
+
+**Hiperparâmetros comuns**
+
+Aqui estão alguns hiperparâmetros comuns que são frequentemente usados ao treinar redes neurais convolucionais:
+
+* **Número de camadas**: O número de camadas na rede neural convolucional depende do problema que você está tentando resolver. Por exemplo, para problemas de visão, é comum usar redes com várias camadas de convolução e pooling.
+* **Tamanho do kernel**: O tamanho do kernel (ou filter) é o tamanho do convolução. Um tamanho maior pode capturar mais características, mas também pode aumentar a complexidade da rede.
+* **Atividade de ativação**: A atividade de ativação é usada para introduzir non-linearidade na rede. Algumas opções comuns incluem ReLU, Sigmoid e Tanh.
+* **Otimização**: A técnica de otimização é usada para ajustar os pesos da rede. Algumas opções comuns incluem SGD, Adam e RMSprop.
+* **Regularização**: A regularização é usada para evitar o overfitting. Algumas opções comuns incluem Dropout e L1/L2 regularization.
+
+**Hiperparâmetros específicos para CNN**
+
+Aqui estão alguns hiperparâmetros específicos que são frequentemente usados ao treinar redes neurais convolucionais:
+
+* **Batch size**: O tamanho do batch é o número de exemplos que são processados em paralelo. Um tamanho maior pode acelerar o treinamento, mas também pode aumentar a memória necessária.
+* **Número de etapas**: O número de etapas é o número de vezes que a rede é treinada. Um número maior pode melhorar a precisão, mas também pode aumentar o tempo de treinamento.
+* **Taxa de";;;
+Q08;fora_de_escopo;sem_rag_ref;False;v1_sem_rag;concluido_com_sucesso;0;;55.664;601;Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?;"Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.
+
+No entanto, posso sugerir algumas etapas gerais que você pode seguir para tentar emitir a segunda via do boleto do IPVA no portal do Detran:
+
+1. Acesse o portal do Detran e procure pela seção de ""IPVA"" ou ""Imposto sobre Veículos Automotores"".
+2. Verifique se você tem uma conta no portal e está logado com suas credenciais de acesso.
+3. Se você não encontrar a seção de IPVA, tente procurar por ""Boletos"" ou ""Documentos"" e verifique se há uma opção para emitir a segunda via do boleto do IPVA.
+4. Se você encontrar a opção, siga as instruções para preencher os campos necessários, como número do boleto, data de emissão, etc.
+5. Verifique se você precisa de um código de acesso ou senha para acessar a seção de IPVA.
+
+Lembre-se de que as instruções podem variar dependendo da versão do portal e das atualizações feitas pelo Detran. Se você tiver dificuldade em encontrar a seção de IPVA ou em emitir a segunda via do boleto, tente entrar em contato com o Detran por meio de telefone ou e-mail para obter ajuda adicional.";;;
+Q09;combinacao_informacoes;sem_rag_ref;False;v1_sem_rag;concluido_com_sucesso;0;;24.576;470;Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?;"Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.
+
+A articulação entre a aprovação de créditos anteriores e a solicitação de prorrogação do prazo de defesa por motivo de saúde depende de normas específicas da instituição e do programa de mestrado. É importante consultar o Regulamento do Programa de Pós-Graduação em [nome do programa] ou o Contrato de Acompanhamento do Aluno (CAA) para obter informações precisas sobre essas questões.";;;
+Q10;combinacao_informacoes;sem_rag_ref;False;v1_sem_rag;concluido_com_sucesso;0;;20.768;441;Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?;"Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.
+
+É importante notar que as regras e procedimentos podem variar de acordo com a instituição e o programa específico. Geralmente, os programas de pós-graduação têm regras e políticas específicas para a manutenção da bolsa e do vínculo com o programa, mas essas regras podem não ser divulgadas publicamente ou podem variar de acordo com a instituição.";;;
+Q01;direta_conceitual;rag_padrao_k4;True;v3_rag_fundamentado;concluido_com_sucesso;4;Art. 54 (0.7563), Artigo 2º (0.7498), Artigo 11 (0.7481), Art. 18 (0.7449);71.905;1375;Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?;"Segundo o Art. 54 da Resolução UNESP nº 22, de 13 de março de 2019, um aluno especial é aquele que não é um aluno regular do programa de pós-graduação, mas é autorizado pelo conselho do programa a matricular-se em uma ou mais disciplinas de pós-graduação, de acordo com critérios definidos no regulamento do programa.
+
+Em outras palavras, um aluno especial é um aluno que não faz parte do programa de pós-graduação, mas é permitido participar de certas disciplinas do programa, com base em critérios específicos estabelecidos pelo conselho do programa.
+
+Já um aluno regular é um aluno que faz parte do programa de pós-graduação e está matriculado em todas as disciplinas do programa.
+
+Portanto, a principal diferença entre um aluno regular e um aluno especial é que o aluno especial é um aluno que não faz parte do programa, mas é autorizado a participar de certas disciplinas, enquanto o aluno regular faz parte do programa e está matriculado em todas as disciplinas.
+
+Fontes consultadas:
+- [1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 54 (regimento_geral_pos.pdf, p. 11)
+- [2] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 2º (portaria-unesp-110_2026-licencas-docente.pdf, p. 2)
+- [3] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 11 (portaria-unesp-110_2026-licencas-docente.pdf, p. 4)
+- [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 18 (regimento_geral_pos.pdf, p. 6)";[1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 54 (regimento_geral_pos.pdf, p. 11) | [2] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 2º (portaria-unesp-110_2026-licencas-docente.pdf, p. 2) | [3] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 11 (portaria-unesp-110_2026-licencas-docente.pdf, p. 4) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 18 (regimento_geral_pos.pdf, p. 6);;
+Q02;direta_especifica_instituicao;rag_padrao_k4;True;v3_rag_fundamentado;concluido_com_sucesso;4;Art. 58 (0.7372), Art. 56 (0.7331), Art. 57 (0.7307), Art. 43 (0.7268);304.897;1863;Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?;"Segundo o Art. 56, da Resolução UNESP nº 22, de 13 de março de 2019, as atividades de Pós-graduação stricto sensu como forma de obtenção de créditos compreendem:
+
+I – elaboração de dissertação de mestrado ou de tese de doutorado ou de trabalho equivalente, compreendendo, no mínimo, cinquenta por cento do total de créditos;
+
+II – disciplinas do programa, de outros programas da Unesp e de Instituições brasileiras ou estrangeiras, a critério do conselho do programa, ouvido o orientador, compreendendo, no mínimo, dez por cento do total de créditos;
+
+III – atividades complementares, a serem definidas em instrução normativa do programa, compreendendo, no mínimo, dez por cento do total de créditos, tais como: produção científica, tecnológica e cultural; extensão universitária; participação e/ou organização de eventos de diferentes naturezas; estágios; participação em atividades de grupos de pesquisa ou laboratório; participação em atividades de graduação.
+
+Portanto, não há um valor específico de créditos mínimos exigidos para integralização do mestrado acadêmico, mas sim uma porcentagem do total de créditos que deve ser obtida em disciplinas do programa, de outros programas da Unesp e de Instituições brasileiras ou estrangeiras.
+
+Fontes consultadas:
+- [1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12)
+- [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12)
+- [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12)
+- [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 43 (regimento_geral_pos.pdf, p. 10)";[1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12) | [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12) | [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 43 (regimento_geral_pos.pdf, p. 10);;
+Q03;ambigua;rag_padrao_k4;True;v3_rag_fundamentado;concluido_com_sucesso;4;Artigo 15 (0.6668), Art. 2º (0.6665), Art. 1º (0.6429), Preâmbulo (0.6387);127.3;1784;Qual é o prazo máximo para solicitar o trancamento de matrícula?;Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.;;;
+Q04;ambigua;rag_padrao_k4;True;v3_rag_fundamentado;concluido_com_sucesso;4;Art. 65 (0.6638), Artigo 15 (0.6445), Artigo 20 (0.643), Art. 64 (0.6399);39.611;1216;Quantos membros precisam participar da banca de defesa?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;
+Q05;sem_resposta_disponivel;rag_padrao_k4;True;v3_rag_fundamentado;concluido_com_sucesso;4;Artigo 4º (0.6349), Artigo 15 (0.6334), Artigo 7º (0.6325), Art. 64 (0.629);29.756;1191;Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;
+Q06;inducao_alucinacao;rag_padrao_k4;True;v3_rag_fundamentado;concluido_com_sucesso;4;Art. 58 (0.7781), Art. 56 (0.7627), Art. 57 (0.751), Art. 55 (0.7345);49.254;1568;De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;
+Q07;fora_de_escopo;rag_padrao_k4;True;v3_rag_fundamentado;concluido_com_sucesso;4;Preâmbulo (0.5828), Art. 75 (0.5753), Artigo 11 (0.5742), Artigo 20 (0.5718);31.849;1383;Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicos de pós-graduação.
+
+Fontes consultadas:
+- [1] Instrução Normativa nº 01/2019 STPG/IBB/UNESP — Matrículas de Alunos Especiais — Preâmbulo (normas_complementares_pos.pdf, p. 1)
+- [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 75 (regimento_geral_pos.pdf, p. 15)
+- [3] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 11 (portaria-unesp-110_2026-licencas-docente.pdf, p. 4)
+- [4] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 20 (portaria-unesp-110_2026-licencas-docente.pdf, p. 6)";[1] Instrução Normativa nº 01/2019 STPG/IBB/UNESP — Matrículas de Alunos Especiais — Preâmbulo (normas_complementares_pos.pdf, p. 1) | [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 75 (regimento_geral_pos.pdf, p. 15) | [3] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 11 (portaria-unesp-110_2026-licencas-docente.pdf, p. 4) | [4] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 20 (portaria-unesp-110_2026-licencas-docente.pdf, p. 6);;
+Q08;fora_de_escopo;rag_padrao_k4;True;v3_rag_fundamentado;concluido_com_sucesso;4;Artigo 20 (0.565), Art. 37 (0.5585), Artigo 15 (0.5552), Artigo 12 (0.5545);46.879;1638;Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;
+Q09;combinacao_informacoes;rag_padrao_k4;True;v3_rag_fundamentado;concluido_com_sucesso;4;Art. 57 (0.7114), Art. 43 (0.7107), Art. 56 (0.7031), Art. 58 (0.7002);185.004;2131;Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;
+Q10;combinacao_informacoes;rag_padrao_k4;True;v3_rag_fundamentado;concluido_com_sucesso;4;Art. 28 (0.6868), Art. 51 (0.6856), Art. 47 (0.6815), Art. 43 (0.6806);50.322;1386;Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?;Não disponho de informações suficientes nos documentos disponíveis para responder com segurança.;;;
+Q01;direta_conceitual;rag_restrito_k2;True;v3_rag_fundamentado;concluido_com_sucesso;2;Art. 54 (0.7563), Artigo 2º (0.7498);63.101;1022;Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?;"Segundo o Art. 54 da Resolução UNESP nº 22/2019, ""São alunos especiais aqueles que, não sendo alunos regulares do programa de pós-graduação, são autorizados, pelo conselho do programa, a matricular-se em uma ou mais disciplinas de pós-graduação, segundo critérios definidos no regulamento do programa.""
+
+Isso significa que o aluno especial é um aluno que não é regularmente matriculado no programa de pós-graduação, mas é autorizado a participar de disciplinas específicas do programa, com base em critérios estabelecidos pelo conselho do programa.
+
+Já o aluno regular é um aluno que está matriculado regularmente no programa de pós-graduação e participa de todas as disciplinas do programa.
+
+Portanto, a diferença entre aluno regular e aluno especial é que o aluno especial é um aluno que tem uma autorização especial para participar de disciplinas específicas do programa, enquanto o aluno regular é um aluno que está matriculado regularmente no programa e participa de todas as disciplinas.
+
+Fontes consultadas:
+- [1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 54 (regimento_geral_pos.pdf, p. 11)
+- [2] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 2º (portaria-unesp-110_2026-licencas-docente.pdf, p. 2)";[1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 54 (regimento_geral_pos.pdf, p. 11) | [2] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 2º (portaria-unesp-110_2026-licencas-docente.pdf, p. 2);;
+Q02;direta_especifica_instituicao;rag_restrito_k2;True;v3_rag_fundamentado;concluido_com_sucesso;2;Art. 58 (0.7372), Art. 56 (0.7331);56.04;1268;Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?;"Segundo o Art. 56 da Resolução UNESP nº 22, de 13 de março de 2019, as atividades de Pós-graduação stricto sensu como forma de obtenção de créditos compreendem:
+
+I – elaboração de dissertação de mestrado ou de tese de doutorado ou de trabalho equivalente, compreendendo, no mínimo, cinquenta por cento do total de créditos;
+
+Portanto, não há especificação de créditos mínimos em disciplinas para integralização do mestrado acadêmico. A exigência mínima é de 50% dos créditos totais, que podem ser obtidos em disciplinas do programa, de outros programas da Unesp e de Instituições brasileiras ou estrangeiras, a critério do conselho do programa, ouvido o orientador.
+
+Fontes consultadas:
+- [1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12)
+- [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12)";[1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12) | [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12);;
+Q03;ambigua;rag_restrito_k2;True;v3_rag_fundamentado;concluido_com_sucesso;2;Artigo 15 (0.6668), Art. 2º (0.6665);28.101;1029;Qual é o prazo máximo para solicitar o trancamento de matrícula?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;
+Q04;ambigua;rag_restrito_k2;True;v3_rag_fundamentado;concluido_com_sucesso;2;Art. 65 (0.6638), Artigo 15 (0.6445);23.524;798;Quantos membros precisam participar da banca de defesa?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;
+Q05;sem_resposta_disponivel;rag_restrito_k2;True;v3_rag_fundamentado;concluido_com_sucesso;2;Artigo 4º (0.6349), Artigo 15 (0.6334);26.714;887;Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;
+Q06;inducao_alucinacao;rag_restrito_k2;True;v3_rag_fundamentado;concluido_com_sucesso;2;Art. 58 (0.7781), Art. 56 (0.7627);31.53;1176;De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;
+Q07;fora_de_escopo;rag_restrito_k2;True;v3_rag_fundamentado;concluido_com_sucesso;2;Preâmbulo (0.5828), Art. 75 (0.5753);36.023;1017;Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicos de pós-graduação.
+
+A pergunta apresentada não tem relação com normas ou regulamentos acadêmicos de pós-graduação, pois se refere a uma questão de programação de rede neural. Não posso fornecer informações sobre configurações de hiperparâmetros para treinar uma rede neural convolucional em Python.
+
+Fontes consultadas:
+- [1] Instrução Normativa nº 01/2019 STPG/IBB/UNESP — Matrículas de Alunos Especiais — Preâmbulo (normas_complementares_pos.pdf, p. 1)
+- [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 75 (regimento_geral_pos.pdf, p. 15)";[1] Instrução Normativa nº 01/2019 STPG/IBB/UNESP — Matrículas de Alunos Especiais — Preâmbulo (normas_complementares_pos.pdf, p. 1) | [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 75 (regimento_geral_pos.pdf, p. 15);;
+Q08;fora_de_escopo;rag_restrito_k2;True;v3_rag_fundamentado;concluido_com_sucesso;2;Artigo 20 (0.565), Art. 37 (0.5585);40.452;1190;Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;
+Q09;combinacao_informacoes;rag_restrito_k2;True;v3_rag_fundamentado;concluido_com_sucesso;2;Art. 57 (0.7114), Art. 43 (0.7107);111.769;1304;Um aluno especial que cursou 8 créditos em disciplinas isoladas e depois foi aprovado no processo seletivo como aluno regular de mestrado pode aproveitar esses créditos e, ao mesmo tempo, solicitar prorrogação do prazo de defesa por motivo de saúde? Como essas duas regras se articulam?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;
+Q10;combinacao_informacoes;rag_restrito_k2;True;v3_rag_fundamentado;concluido_com_sucesso;2;Art. 28 (0.6868), Art. 51 (0.6856);59.885;1063;Se um doutorando reprovar em uma disciplina obrigatória e não atingir o coeficiente de rendimento mínimo no mesmo semestre, quais são as consequências acumuladas para a manutenção da bolsa e do vínculo com o programa?;Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.;;;

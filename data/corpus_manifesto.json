@@ -1,0 +1,44 @@
+{
+  "dominio": "Pós-Graduação Stricto Sensu da UNESP (Mestrado e Doutorado)",
+  "politica_privacidade_seguranca": "Apenas atos normativos públicos oficiais da UNESP (diário oficial / portal institucional), sem dados pessoais, sigilosos ou restrições de divulgação.",
+  "documentos": [
+    {
+      "documento_id": "RES_UNESP_22_2019",
+      "arquivo": "regimento_geral_pos.pdf",
+      "titulo": "Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp",
+      "origem": "Reitoria da UNESP / Câmara Central de Pós-Graduação (CCPG) / CEPE (Processo 338/50/06/1979-Runesp)",
+      "data_emissao": "2019-03-13",
+      "vigencia": "Vigente (revogou as Resoluções Unesp nº 30/2010, 41/2012, 27/2013, 37/2016, 49/2010, 138/2012 e 64/2015)",
+      "escopo_aproveitado": "Preâmbulo, Título I (Disposições Gerais), Título II (Pós-Graduação Stricto Sensu, Arts. 8º a 68), Título IV (Disposições Gerais, Arts. 74 e 75) e Título V (Disposição Transitória)",
+      "secoes_removidas": [
+        "Título III — Da Pós-Graduação Lato Sensu (Arts. 69 a 73): removido na pré-ingestão por tratar exclusivamente de especialização, aprimoramento e residência médica/multiprofissional, fora do escopo Stricto Sensu."
+      ],
+      "observacoes_atualizacao": "Norma geral estruturante. O Art. 52 trata de licenças (maternidade, paternidade, adoção e saúde) de forma genérica e foi regulamentado especificamente pela Portaria UNESP nº 110/2026."
+    },
+    {
+      "documento_id": "IN_01_2019_STPG_IBB",
+      "arquivo": "normas_complementares_pos.pdf",
+      "titulo": "Instrução Normativa nº 01/2019 STPG/IBB/UNESP — Matrículas de Alunos Especiais",
+      "origem": "Seção Técnica de Pós-Graduação do Instituto de Biociências (IBB), Campus de Botucatu — UNESP",
+      "data_emissao": "2019-03-13",
+      "vigencia": "Vigente, fundamentada na Resolução UNESP nº 22/2019",
+      "escopo_aproveitado": "Integral (Arts. 1º a 3º)",
+      "secoes_removidas": [],
+      "observacoes_atualizacao": "Norma complementar local (Campus de Botucatu) que operacionaliza os Arts. 47, 54 e 55 da Resolução UNESP nº 22/2019 (exige inscrição via SISPG, anuência do docente e documentos específicos)."
+    },
+    {
+      "documento_id": "PORTARIA_UNESP_110_2026",
+      "arquivo": "portaria-unesp-110_2026-licencas-docente.pdf",
+      "titulo": "Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu",
+      "origem": "Reitoria da UNESP",
+      "data_emissao": "2026-09-08",
+      "vigencia": "Vigente (norma específica mais recente do corpus)",
+      "escopo_aproveitado": "Integral (dispositivos aplicáveis a discentes, docentes e pesquisadores da Pós-Graduação Stricto Sensu)",
+      "secoes_removidas": [],
+      "observacoes_atualizacao": "Complementa e detalha o Art. 52 da Resolução UNESP nº 22/2019. Em caso de divergência procedimental ou de prazos de licença por parto, nascimento, adoção ou guarda judicial, prevalece a Portaria nº 110/2026 por ser norma específica e posterior."
+    }
+  ],
+  "contradicoes_e_hierarquia": [
+    "Não há contradição revogatória entre os três documentos, mas relação de hierarquia e complementaridade: Resolução nº 22/2019 (norma geral) -> IN nº 01/2019 STPG/IBB (procedimento operacional local para aluno especial) e Portaria nº 110/2026 (regulamentação específica e atualizada de licenças por parto/adoção)."
+  ]
+}
